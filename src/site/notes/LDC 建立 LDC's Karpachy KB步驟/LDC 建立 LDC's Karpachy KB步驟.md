@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 近來很熱門的Karpachy KB管理，我把它復刻一下，重點就是利用工具將知識整合，他是用Obsidian+Cluade Code。網上很多人也復刻了，我參考一些網路上各家方式。用一個不花錢的方式，盡量復刻了一下
