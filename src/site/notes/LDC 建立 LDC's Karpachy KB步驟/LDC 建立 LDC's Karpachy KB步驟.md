@@ -28,15 +28,15 @@ G:\我的雲端硬碟\LDC's Obsidian\LDC's Obsidian\LDC's Karpachy KB\llm-wiki.m
 至此可以將想建立KB的資料，PDF、圖片什麼的都行，丟到raw資料夾內，在Obsidian內也可看到這些資料了，之後就可用LLM做知識整合KB了。
 # 將網頁擷至raw中
 但最好用方便的，是直接在看網頁將其資訊擷入，這也是Karpachy最愛用的，此時就要裝Obsidian Web Clipper plug in了。裝好後的重點就是Edit Template ->Note Location。![Pasted image 20260418181642.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260418181642.png)
-Template name用在Obsidain 建的資料夾LDC's Karpachy KB，比較不會搞錯，但最重要的是Note location:LDC's Karpachy KB/raw，這個"\"很重要，這樣才能正確的將網頁擷至raw。![Pasted image 20260419100448.png](/img/user/Pasted%20image%2020260419100448.png)
+Template name用在Obsidain 建的資料夾LDC's Karpachy KB，比較不會搞錯，但最重要的是Note location:LDC's Karpachy KB/raw，這個"\"很重要，這樣才能正確的將網頁擷至raw。![Pasted image 20260419100448.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260419100448.png)
 設定好後，在網頁內按右鍵->Obsidian Web Clipper ->上方選定剛設定的LDC's Karpachy KB，就會把網頁擷至raw了。
 
 
-![Pasted image 20260419100213.png](/img/user/Pasted%20image%2020260419100213.png)
+![Pasted image 20260419100213.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260419100213.png)
 
 # LLM製作KB
 在AGENT的CLI中輸入:
 ==ingest== G:\我的雲端硬碟\LDC's Obsidian\LDC's Obsidian\LDC's Karpachy KB\raw
 如此就製作好了。
-日後再有新的資料放入raw內，再ingest，就會將新資料與先前做好的wiki，再迭代產生新的wiki，而不用把全部的新舊資料再做一次了，時間及token可以省很多。![Pasted image 20260419101409.png](/img/user/Pasted%20image%2020260419101409.png)
+日後再有新的資料放入raw內，再ingest，就會將新資料與先前做好的wiki，再迭代產生新的wiki，而不用把全部的新舊資料再做一次了，時間及token可以省很多。![Pasted image 20260419101409.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260419101409.png)
 而在llm-wiki.md中還有其他的Operation:Query, Lint(就是KB的健檢)，詳細之後再看。![Pasted image 20260418183349.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260418183349.png)
