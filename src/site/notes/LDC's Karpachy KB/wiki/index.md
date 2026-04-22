@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-s-karpachy-kb/wiki/index/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ldc-s-karpachy-kb/wiki/index/","title":"Wiki Index","dg-note-properties":{"title":"Wiki Index","aliases":["Wiki Index"],"linter-yaml-title-alias":"Wiki Index","date created":"2026-04-18 14:19:12","date modified":"2026-04-22 14:00:32","created":"2026-04-18T14:19","updated":"2026-04-22T14:00"}}
 ---
 
 # Wiki Index

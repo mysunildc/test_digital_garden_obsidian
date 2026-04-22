@@ -1,8 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","tags":["gardenEntry"],"dg-note-properties":{"date created":"2026-04-18 16:41:01","date modified":"2026-04-22 11:45:54"}}
+{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","tags":["gardenEntry"],"dg-note-properties":{"date created":"2026-04-18 16:41:01","date modified":"2026-04-22 14:00:11","created":"2026-04-18T16:41","updated":"2026-04-22T13:55","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","aliases":["在Obsian內建一個資料夾以使得之後在此內建立KB"],"linter-yaml-title-alias":"在Obsian內建一個資料夾以使得之後在此內建立KB"}}
 ---
 
-最後更新： {{date}} {{time}}
+最後更新：{{DATE:YYYY-MM-DD}} {{TIME:HH:mm:ss}}
+
+date modified: 2026-04-22 13:52
+date modified:
 近來很熱門的Karpachy KB管理，我把它復刻一下，重點就是利用工具將知識整合，他是用Obsidian+Cluade Code。網上很多人也復刻了，我參考一些網路上各家方式。用一個不花錢的方式，盡量復刻了一下 
 
 ![Pasted image 20260418171323.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260418171323.png)
