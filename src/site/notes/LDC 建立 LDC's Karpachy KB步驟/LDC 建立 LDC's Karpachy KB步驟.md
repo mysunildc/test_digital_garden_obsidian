@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","tags":["gardenEntry"],"created":"2026-04-18T16:41:01.902+08:00","updated":"2026-04-22T15:54:06.703+08:00","dg-note-properties":{"date created":"2026-04-18 16:41:01","date modified":"2026-04-22 15:54:06","created":"2026-04-18T16:41","updated":"2026-04-22T15:54","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","aliases":["在Obsian內建一個資料夾以使得之後在此內建立KB"],"linter-yaml-title-alias":"在Obsian內建一個資料夾以使得之後在此內建立KB"}}
+{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","created":"2026-04-18T16:41:01.902+08:00","updated":"2026-04-23T15:57:30.324+08:00","dg-note-properties":{"date created":"2026-04-18 16:41:01","date modified":"2026-04-23 15:57:30","created":"2026-04-18T16:41","updated":"2026-04-23T15:57","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","aliases":["在Obsian內建一個資料夾以使得之後在此內建立KB"],"linter-yaml-title-alias":"在Obsian內建一個資料夾以使得之後在此內建立KB"}}
 ---
 
 最後更新：{{DATE:YYYY-MM-DD}} {{TIME:HH:mm:ss}}
@@ -35,7 +35,7 @@ G:\我的雲端硬碟\LDC's Obsidian\LDC's Obsidian\LDC's Karpachy KB\llm-wiki.m
 # 在raw資料夾中放入資料以建立KB
 至此可以將想建立KB的資料，PDF、圖片什麼的都行，丟到raw資料夾內，在Obsidian內也可看到這些資料了，之後就可用LLM做知識整合KB了。
 # 將網頁擷至raw中
-但最好用方便的，是直接在看網頁將其資訊擷入，這也是Karpachy最愛用的，此時就要裝Obsidian Web Clipper plug in了。裝好後的重點就是Edit Template ->Note Location。![Pasted image 20260418181642.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260418181642.png)
+但最好用方便的，是直接在看網頁將其資訊擷入，這也是Karpachy最愛用的，此時就要裝Obsidian Web Clipper plug in了，它十分強大，若想多瞭解，可再多上網參考。裝好後的重點就是Edit Template ->Note Location。![Pasted image 20260418181642.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260418181642.png)
 Template name用在Obsidain 建的資料夾LDC's Karpachy KB，比較不會搞錯，但最重要的是Note location:LDC's Karpachy KB/raw，這個"\"很重要，這樣才能正確的將網頁擷至raw。![Pasted image 20260419100448.png](/img/user/LDC%20%E5%BB%BA%E7%AB%8B%20LDC's%20Karpachy%20KB%E6%AD%A5%E9%A9%9F/Pasted%20image%2020260419100448.png)
 設定好後，在網頁內按右鍵->Obsidian Web Clipper ->上方選定剛設定的LDC's Karpachy KB，就會把網頁擷至raw了。
 
