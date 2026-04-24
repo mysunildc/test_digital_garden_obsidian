@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-obsidan-plugin/digital-garden/","title":"Digital Garden","created":"2026-04-24T16:48:41.368+08:00","updated":"2026-04-24T17:28:32.015+08:00","dg-note-properties":{"created":"2026-04-24T16:48","updated":"2026-04-24T17:26","date created":"2026-04-24 16:48:41","date modified":"2026-04-24 17:28:30","title":"Digital Garden"}}
+{"dg-publish":true,"permalink":"/ldc-obsidan-plugin/digital-garden/","title":"Digital Garden","created":"2026-04-24T16:48:41.368+08:00","updated":"2026-04-24T17:47:51.105+08:00","dg-note-properties":{"created":"2026-04-24T16:48","updated":"2026-04-24T17:47","date created":"2026-04-24 16:48:41","date modified":"2026-04-24 17:47:51","title":"Digital Garden"}}
 ---
 
 
@@ -9,6 +9,6 @@
 或是按Ctrl+P，搜尋後點入也可:
 ![Pasted image 20260424172504.png](/img/user/Pasted%20image%2020260424172504.png)
 
-Publish All Notes Marked for publish可以一次將所有有更新過的Notes，全Publish
+Publish All Notes Marked for publish可以一次將所有有更新過的Notes，Publish(含刪除)
 
 https://zhuanlan.zhihu.com/p/677556713
