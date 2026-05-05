@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","created":"2026-04-18T16:41:01.902+08:00","updated":"2026-04-24T17:46:53.386+08:00","dg-note-properties":{"date created":"2026-04-18 16:41:01","date modified":"2026-04-24 17:46:53","created":"2026-04-18T16:41","updated":"2026-04-24T17:46","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","aliases":["在Obsian內建一個資料夾以使得之後在此內建立KB"],"linter-yaml-title-alias":"在Obsian內建一個資料夾以使得之後在此內建立KB"}}
+{"dg-publish":true,"permalink":"/ldc-ldc-s-karpachy-kb/ldc-ldc-s-karpachy-kb/","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","created":"2026-05-05T10:32:10.300+08:00","updated":"2026-04-24T17:46:53.386+08:00","dg-note-properties":{"date created":"2026-04-18 16:41:01","date modified":"2026-04-24 17:46:53","created":"2026-04-18T16:41","updated":"2026-04-24T17:46","title":"在Obsian內建一個資料夾以使得之後在此內建立KB","aliases":["在Obsian內建一個資料夾以使得之後在此內建立KB"],"linter-yaml-title-alias":"在Obsian內建一個資料夾以使得之後在此內建立KB"}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-obsidan-plugin/digital-garden/","title":"Digital Garden","created":"2026-04-24T16:48:41.368+08:00","updated":"2026-04-24T17:47:51.105+08:00","dg-note-properties":{"created":"2026-04-24T16:48","updated":"2026-04-24T17:47","date created":"2026-04-24 16:48:41","date modified":"2026-04-24 17:47:51","title":"Digital Garden"}}
+{"dg-publish":true,"permalink":"/ldc-obsidan-plugin/digital-garden/","title":"Digital Garden","created":"2026-05-05T10:32:10.571+08:00","updated":"2026-04-24T17:47:51.105+08:00","dg-note-properties":{"created":"2026-04-24T16:48","updated":"2026-04-24T17:47","date created":"2026-04-24 16:48:41","date modified":"2026-04-24 17:47:51","title":"Digital Garden"}}
 ---
 
 
