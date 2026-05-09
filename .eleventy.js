@@ -761,7 +761,9 @@ module.exports = function(eleventyConfig) {
       singleTags: ["link"],
     },
   });
-
+  //20260510 12:37 add 
+eleventyConfig.addPassthroughCopy({ "src/site/robots.txt": "/robots.txt" });
+   //20260510 12:37 add
   userEleventySetup(eleventyConfig);
 
   return {
