@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ldc-s-karpachy-kb/wiki/index/","title":"Wiki Index","created":"2026-05-05T10:32:09.641+08:00","updated":"2026-04-22T14:00:34.739+08:00","dg-note-properties":{"title":"Wiki Index","aliases":["Wiki Index"],"linter-yaml-title-alias":"Wiki Index","date created":"2026-04-18 14:19:12","date modified":"2026-04-22 14:00:32","created":"2026-04-18T14:19","updated":"2026-04-22T14:00"}}
+{"dg-publish":true,"permalink":"/ldc-s-karpachy-kb/wiki/index/","title":"Wiki Index","created":"2026-05-05T10:32:09.641+08:00","updated":"2026-05-09T17:44:20.380+08:00","dg-note-properties":{"title":"Wiki Index","aliases":["Wiki Index"],"linter-yaml-title-alias":"Wiki Index","date created":"2026-04-18 14:19:12","date modified":"2026-05-09 17:44:20","created":"2026-04-18T14:19","updated":"2026-05-09T17:44"}}
 ---
 
 # Wiki Index
