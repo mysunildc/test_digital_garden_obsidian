@@ -1,0 +1,6 @@
+/* 讓 Mermaid 圖背景透明，跟著網站深色底，而不是白卡 */
+.mermaid,
+pre.mermaid,
+.mermaid > svg {
+  background: transparent !important;
+}
