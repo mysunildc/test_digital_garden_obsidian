@@ -1,9 +1,12 @@
 ---
-{"dg-publish":true,"dg-permalink":"google-oauth2-service-account-setup","permalink":"/google-oauth2-service-account-setup/","title":"google-oauth2-service-account-setup","tags":["google-oauth2","service-account","domain-wide-delegation","oauth","https","tutorial"],"dgShowToc":true,"created":"2026-06-16T16:58:00.656+08:00","updated":"2026-06-16T17:37:44.193+08:00","dg-note-properties":{"title":"google-oauth2-service-account-setup","description":"一步步設定 Google OAuth2 網域登入與 Service Account 網域委派（domain-wide delegation）：建立 Cloud 專案、OAuth 用戶端、HTTPS 憑證（多語言）、讀取 Directory、用群組控管功能權限，含對照表與除錯表。","tags":["google-oauth2","service-account","domain-wide-delegation","oauth","https","tutorial"],"created":"2026-06-16T16:58","updated":"2026-06-16T17:37","date created":"2026-06-16 16:58:00","date modified":"2026-06-16 17:37:44"}}
+{"dg-publish":true,"dg-permalink":"google-oauth2-service-account-setup","permalink":"/google-oauth2-service-account-setup/","title":"google-oauth2-service-account-setup","tags":["google-oauth2","service-account","domain-wide-delegation","oauth","https","tutorial"],"dgShowToc":true,"created":"2026-06-16T16:58:00.656+08:00","updated":"2026-06-16T17:41:32.702+08:00","dg-note-properties":{"title":"google-oauth2-service-account-setup","description":"一步步設定 Google OAuth2 網域登入與 Service Account 網域委派（domain-wide delegation）：建立 Cloud 專案、OAuth 用戶端、HTTPS 憑證（多語言）、讀取 Directory、用群組控管功能權限，含對照表與除錯表。","tags":["google-oauth2","service-account","domain-wide-delegation","oauth","https","tutorial"],"created":"2026-06-16T16:58","updated":"2026-06-16T17:37","date created":"2026-06-16 16:58:00","date modified":"2026-06-16 17:41:30"}}
 ---
 
 
-教你替自己的網頁應用接上兩件事：**(A)** 只允許「自家 Google Workspace 網域」的帳號登入；**(B)** 後端用 **Service Account + 網域委派（domain-wide delegation）** 讀取目錄資料（使用者、群組成員），並進一步**用 Google 群組控管功能權限**。從建立 Cloud 專案、OAuth 用戶端、HTTPS 憑證（多語言做法），到網域委派授權，逐步、附對照表與除錯表。
+教你替自己的網頁應用接上兩件事：
+**(A)** 只允許「自家 Google Workspace 網域」的帳號登入
+**(B)** 後端用 **Service Account + 網域委派（domain-wide delegation）** 讀取目錄資料（使用者、群組成員）
+並進一步**用 Google 群組控管功能權限**。從建立 Cloud 專案、OAuth 用戶端、HTTPS 憑證（多語言做法），到網域委派授權，逐步、附對照表與除錯表。
 
 > [!abstract] 適用範圍與前置需求
 > - **適用**：任何後端框架（Java / Node / Python / .NET / Go / PHP / Ruby…）。
